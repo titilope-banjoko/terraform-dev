@@ -6,5 +6,5 @@ provider "aws" {
 
 resource "aws_instance" "MyFirstInstance" {
   ami = "ami-0ffacdb5ef5dc91a5"
-  instance_type = "t2.micro"
+  instance_type = "t3.micro"
 }
